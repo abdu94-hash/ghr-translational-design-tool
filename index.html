@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GHR Translational Design Tool</title>
+<meta name="description" content="A planning aid that walks a GHR-axis intervention from preclinical evidence to a clinical development design. Companion to Growth Hormone Receptor Signaling in Cancer.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%231f3864'/%3E%3Cpath d='M8 23V9h3v5h4V9h3v14h-3v-6h-4v6zm13 0V9h3v14z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1>GHR Translational Design Tool</h1>
+    <p>From preclinical evidence to a clinical development design for a GH&#8211;GHR axis intervention. A planning aid, not medical or regulatory advice.</p>
+  </div>
+  <div class="topactions">
+    <button id="btn-save" class="btn">Save file</button>
+    <label for="file-load" class="btn btn-quiet">Open file</label>
+    <input type="file" id="file-load" accept=".json,application/json" hidden>
+    <button id="btn-reset" class="btn btn-quiet">New plan</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="steps" id="stepnav" aria-label="Steps"></nav>
+  <main id="main"></main>
+</div>
+
+<footer class="foot">
+  <p><strong>What this tool does and does not do.</strong> It records the evidence you enter, applies the published frameworks to it, and writes out a development plan with its gaps named. It supplies no incidence, response rate, adverse-effect rate or effect size of its own: where a plan needs one, it asks you for the value and the source. Nothing here is medical advice, regulatory advice or a substitute for a protocol, a statistician or regulatory counsel.</p>
+  <p class="small">Frameworks and citations are from <em>Growth Hormone Receptor Signaling in Cancer: Evidence and Prospects for Therapy and Prevention</em> (Selim Medical Press). Your entries stay in this browser; nothing is uploaded. <a href="docs/METHOD.md">How each step maps to the book</a>.</p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/export.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
