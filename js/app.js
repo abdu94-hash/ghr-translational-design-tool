@@ -647,6 +647,25 @@ function render() {
   ]));
 }
 
+/* Text size. Everything on the page is sized in rem, so moving the root size
+ * moves the whole interface together. The choice is remembered. */
+const TEXT_SIZES = [18, 20, 22, 25];
+function applyTextSize() {
+  let n = parseInt(localStorage.getItem("ghr-text-size") || "18", 10);
+  if (TEXT_SIZES.indexOf(n) < 0) n = 18;
+  document.documentElement.style.fontSize = n + "px";
+  const b = document.getElementById("btn-text");
+  if (b) b.textContent = "Text size " + (TEXT_SIZES.indexOf(n) + 1) + "/" + TEXT_SIZES.length;
+}
+try { applyTextSize(); } catch (e) { /* private mode */ }
+document.getElementById("btn-text").addEventListener("click", () => {
+  let n = parseInt(localStorage.getItem("ghr-text-size") || "18", 10);
+  const i = TEXT_SIZES.indexOf(n);
+  n = TEXT_SIZES[(i + 1) % TEXT_SIZES.length];
+  try { localStorage.setItem("ghr-text-size", String(n)); } catch (e) { /* ignore */ }
+  applyTextSize();
+});
+
 document.getElementById("btn-save").addEventListener("click", () => downloadText(planFilename("json"), JSON.stringify(state, null, 2)));
 document.getElementById("btn-reset").addEventListener("click", () => {
   if (confirm("Start a new plan? The current one is cleared from this browser. Save it first if you want to keep it.")) {
