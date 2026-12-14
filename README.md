@@ -6,7 +6,7 @@ It walks a researcher from preclinical evidence to a clinical development design
 
 ## Notice
 
-© Dr. Hafez Selim. The tool is for education only. It is **not medical advice**, not clinical decision support, not a medical device, not validated regulatory submission software, and not legal, patent or regulatory advice. It is not a substitute for a protocol, a statistician, an ethics committee or regulatory consultation, and nothing in it recommends a dose, a schedule or an off-label use. It supplies no clinical or epidemiological values of its own: every reference figure is transcribed from the source cited beside it and must be verified against the primary publication before use. The views expressed are the author's personal views and do not represent any current or former employer, client, institution, professional society or regulatory body. Provided as is under the MIT licence, without warranty. The full terms are in the tool itself, under **Full terms of use** in the footer, and are accepted on first use.
+© Dr. Hafez Selim. The tool is for education only. It is **not medical advice**, not clinical decision support, not a medical device, not validated regulatory submission software, and not legal, patent or regulatory advice. It is not a substitute for a protocol, a statistician, an ethics committee or regulatory consultation, and nothing in it recommends a dose, a schedule or an off-label use. It supplies no clinical or epidemiological values of its own: every reference figure is transcribed from the source cited beside it and must be verified against the primary publication before use. The views expressed are the author's personal views and do not represent any current or former employer, client, institution, professional society or regulatory body. **Not for commercial use:** the tool is licensed under CC BY-NC 4.0. Provided as is, without warranty. The full terms are in the tool itself, under **Full terms of use** in the footer, and are accepted on first use.
 
 ## Try it
 
@@ -65,4 +65,6 @@ Corrections to the reference data are welcome, and are the most valuable contrib
 
 ## Licence
 
-Code: MIT (see `LICENSE`). The frameworks, wording and citation set are from the book and remain the author's.
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) — see `LICENSE`. You may share and adapt the tool with attribution for education, research and your own non-commercial planning. **Commercial use is not permitted** without the author's written permission, including use inside a commercial product or service or in a fee-bearing consultancy deliverable.
+
+The text of the book is not covered by this licence; all rights in it are reserved by the author. The published sources in the reference data remain the property of their own rights holders; they are cited, not reproduced.

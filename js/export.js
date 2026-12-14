@@ -57,7 +57,9 @@ const TERMS_SHORT = [
   "The verdicts restate published frameworks; they are not peer review, not an endorsement, and not a determination that any study should proceed.",
   "Nothing here recommends a dose, a schedule, a route or an off-label use of any medicine.",
   "The views are the author's personal views only and do not represent any employer, client, institution, professional society or regulatory body.",
-  "Provided as is under the MIT licence, without warranty of any kind and with no liability for any decision taken in reliance on it."
+  "Not for commercial use: licensed under CC BY-NC 4.0. Share and adapt with attribution for non-commercial purposes only.",
+  "All rights in the book are reserved by the author, and the cited sources remain the property of their own rights holders.",
+  "Provided as is, without warranty of any kind and with no liability for any decision taken in reliance on it."
 ];
 
 function buildMarkdown() {
@@ -76,7 +78,7 @@ function buildMarkdown() {
   L.push("| Prepared by | " + v(m.author) + " |");
   L.push("| Date | " + v(m.date) + " |");
   L.push("");
-  L.push("> **Educational planning document. Not medical advice, not clinical decision support, not a medical device, not legal or regulatory advice.**");
+  L.push("> **Educational planning document. Not medical advice, not clinical decision support, not a medical device, not legal or regulatory advice. Not for commercial use.**");
   L.push("> ");
   L.push("> This plan was assembled with the GHR Translational Design Tool, which applies the frameworks in *Growth Hormone Receptor Signaling in Cancer: Evidence and Prospects for Therapy and Prevention* to the evidence entered by its user. Every number below was entered by that user or transcribed from a cited source; the tool supplies no incidence, response rate, adverse-effect rate or effect size of its own, and has not verified the entries against their primary publications. It is not a substitute for a protocol, a statistician, an ethics committee, regulatory consultation or patent counsel. Nothing here recommends a dose, a schedule or an off-label use. The views are the author\u2019s personal views only.");
   L.push("");
