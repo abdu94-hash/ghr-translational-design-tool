@@ -151,3 +151,28 @@ pre.out{
   main{padding:0}
   pre.out{max-height:none;border:0;padding:0;background:#fff}
 }
+
+/* ---------- acceptance gate and terms ---------- */
+.gate[hidden]{display:none}
+.gate{position:fixed;inset:0;background:rgba(21,41,76,.93);z-index:50;overflow:auto;padding:28px 16px;display:flex;align-items:flex-start;justify-content:center}
+.gatebox{background:var(--white);border-radius:6px;max-width:72ch;width:100%;padding:26px 30px 28px;box-shadow:0 8px 40px rgba(0,0,0,.35)}
+.gatekicker{margin:0 0 4px;font-size:.88rem;letter-spacing:.09em;text-transform:uppercase;color:var(--blue);font-weight:600}
+.gatebox h2{font-size:1.55rem;margin:0 0 .35em}
+.gatelede{margin:0 0 16px;color:var(--mid)}
+.gatelist{margin:0 0 20px;padding-left:22px}
+.gatelist li{margin:0 0 10px}
+.gatecheck{display:flex;gap:10px;align-items:flex-start;border-top:1px solid var(--line);padding-top:16px;margin-bottom:16px;cursor:pointer}
+.gatecheck input{margin-top:5px;flex:0 0 auto;width:19px;height:19px}
+#gate-begin[disabled]{opacity:.45;cursor:not-allowed}
+.strap{margin:.45em 0 0 !important;font-size:.9rem !important;color:#f0d9a8 !important;letter-spacing:.02em}
+.terms{border:1px solid var(--line);border-radius:5px;background:var(--white);margin:0 0 14px}
+.terms summary{padding:11px 14px;cursor:pointer;font-weight:600;color:var(--navy);font-size:1.02rem}
+.terms[open] summary{border-bottom:1px solid var(--line)}
+.terms ol{margin:0;padding:14px 14px 16px 36px;font-size:.96rem}
+.terms li{margin:0 0 9px;max-width:95ch}
+@media print{
+  .gate{display:none !important}
+  .terms{break-before:page}
+  .terms[open] summary,.terms summary{font-size:12pt}
+  .terms ol{display:block}
+}

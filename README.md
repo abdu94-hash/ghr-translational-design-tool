@@ -4,7 +4,9 @@ A companion tool to *Growth Hormone Receptor Signaling in Cancer: Evidence and P
 
 It walks a researcher from preclinical evidence to a clinical development design for a GH–GHR axis intervention in a chosen tumor type: a translational readiness score, a model scorecard, a compartment and confounding check, a modality-by-compartment match, the combination decision tree, biomarker contexts of use, stages and endpoints, a prevention benefit–risk worksheet, and a falsification commitment. It then writes the whole thing out as a development plan in Markdown or JSON.
 
-**It is a planning aid. It is not medical advice, regulatory advice, or a substitute for a protocol, a statistician or regulatory counsel.**
+## Notice
+
+© Dr. Hafez Selim. The tool is for education only. It is **not medical advice**, not clinical decision support, not a medical device, not validated regulatory submission software, and not legal, patent or regulatory advice. It is not a substitute for a protocol, a statistician, an ethics committee or regulatory consultation, and nothing in it recommends a dose, a schedule or an off-label use. It supplies no clinical or epidemiological values of its own: every reference figure is transcribed from the source cited beside it and must be verified against the primary publication before use. The views expressed are the author's personal views and do not represent any current or former employer, client, institution, professional society or regulatory body. Provided as is under the MIT licence, without warranty. The full terms are in the tool itself, under **Full terms of use** in the footer, and are accepted on first use.
 
 ## Try it
 

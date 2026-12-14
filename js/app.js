@@ -621,6 +621,27 @@ function fillBR() {
     : "<strong>Observed effect.</strong> State the effect measure by name (HR, IRR, OR) and the population it was observed in, since transportability to your population is itself an assumption." }));
 }
 
+/* The acceptance gate. Shown until the terms are acknowledged in this browser;
+ * acknowledgement is recorded locally and nothing is transmitted. */
+const GATE_KEY = "ghr-terms-accepted-v1";
+function initGate() {
+  const gate = document.getElementById("gate");
+  if (!gate) return;
+  let accepted = false;
+  try { accepted = localStorage.getItem(GATE_KEY) === "1"; } catch (e) { /* private mode */ }
+  if (accepted) return;
+  gate.hidden = false;
+  const box = document.getElementById("gate-ok");
+  const go = document.getElementById("gate-begin");
+  box.addEventListener("change", () => { go.disabled = !box.checked; });
+  go.addEventListener("click", () => {
+    if (!box.checked) return;
+    try { localStorage.setItem(GATE_KEY, "1"); } catch (e) { /* ignore */ }
+    gate.hidden = true;
+  });
+}
+initGate();
+
 /* ---------------- shell ---------------- */
 
 function render() {
